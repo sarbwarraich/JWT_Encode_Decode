@@ -1,0 +1,6 @@
+{
+  "name": "JWT Authentication in NodeJS",
+  "description": "An interactive playground and tutorial for understanding JSON Web Token authorization in NodeJS and Express using a gorgeous developer-themed cockpit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
